@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "product": "currents-caps",
+ "title": "Currents averaged to 200, 350 and 1000 m (ESPC)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T23:51:29Z",
+ "updated": "2026-12-05T21:44:56Z",
+ "hour": "2026-12-05T21:00:00Z",
+ "modelRun": "2026-12-04T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2026-12-05T21:00:00Z",
+  "2026-12-06T00:00:00Z"
+ ],
+ "files": {
+  "currents-antarctic-avg1000m-f36h.json": {
+   "bytes": 1440706
+  },
+  "currents-antarctic-avg1000m-vbar1d.json": {
+   "bytes": 3309346
+  },
+  "currents-antarctic-avg1000m.json": {
+   "bytes": 1438987
+  },
+  "currents-antarctic-avg200m-f36h.json": {
+   "bytes": 1464330
+  },
+  "currents-antarctic-avg200m-vbar1d.json": {
+   "bytes": 3340050
+  },
+  "currents-antarctic-avg200m.json": {
+   "bytes": 1463895
+  },
+  "currents-antarctic-avg350m-f36h.json": {
+   "bytes": 1456299
+  },
+  "currents-antarctic-avg350m-vbar1d.json": {
+   "bytes": 3331357
+  },
+  "currents-antarctic-avg350m.json": {
+   "bytes": 1455153
+  },
+  "currents-arctic-avg1000m-f36h.json": {
+   "bytes": 1991710
+  },
+  "currents-arctic-avg1000m-vbar1d.json": {
+   "bytes": 4160068
+  },
+  "currents-arctic-avg1000m.json": {
+   "bytes": 1986740
+  },
+  "currents-arctic-avg200m-f36h.json": {
+   "bytes": 2010165
+  },
+  "currents-arctic-avg200m-vbar1d.json": {
+   "bytes": 4183361
+  },
+  "currents-arctic-avg200m.json": {
+   "bytes": 1999793
+  },
+  "currents-arctic-avg350m-f36h.json": {
+   "bytes": 2002802
+  },
+  "currents-arctic-avg350m-vbar1d.json": {
+   "bytes": 4174954
+  },
+  "currents-arctic-avg350m.json": {
+   "bytes": 1994978
+  },
+  "currents-atlantic-avg1000m-f36h.json": {
+   "bytes": 637455
+  },
+  "currents-atlantic-avg1000m-vbar1d.json": {
+   "bytes": 1447345
+  },
+  "currents-atlantic-avg1000m.json": {
+   "bytes": 636956
+  },
+  "currents-atlantic-avg200m-f36h.json": {
+   "bytes": 661122
+  },
+  "currents-atlantic-avg200m-vbar1d.json": {
+   "bytes": 1482167
+  },
+  "currents-atlantic-avg200m.json": {
+   "bytes": 660900
+  },
+  "currents-atlantic-avg350m-f36h.json": {
+   "bytes": 656325
+  },
+  "currents-atlantic-avg350m-vbar1d.json": {
+   "bytes": 1475657
+  },
+  "currents-atlantic-avg350m.json": {
+   "bytes": 656205
+  },
+  "currents-avg1000m-f36h.json": {
+   "bytes": 534486
+  },
+  "currents-avg1000m-vbar1d.json": {
+   "bytes": 1171633
+  },
+  "currents-avg1000m.json": {
+   "bytes": 533403,
+   "sha256": "d8f6a6ef4ee874d6f02d899b39a61f3241214dad6f594e4006f2ef41abaf7243"
+  },
+  "currents-avg200m-f36h.json": {
+   "bytes": 551741
+  },
+  "currents-avg200m-vbar1d.json": {
+   "bytes": 1199024
+  },
+  "currents-avg200m.json": {
+   "bytes": 551368,
+   "sha256": "cf688aeb8fcfeea0683f02c7126aa43cd250c84dc910e58bbce50ff13d995da9"
+  },
+  "currents-avg350m-f36h.json": {
+   "bytes": 547111
+  },
+  "currents-avg350m-vbar1d.json": {
+   "bytes": 1191789
+  },
+  "currents-avg350m.json": {
+   "bytes": 546528,
+   "sha256": "f593753dbe5ac97e8b2d3102eeea1667f7e5522bb508b4b06254c9842f2cf634"
+  }
+ },
+ "tiles": {
+  "tiles-avg1000m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-avg1000m-f36h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-avg200m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-avg200m-f36h": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-avg350m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-avg350m-f36h": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

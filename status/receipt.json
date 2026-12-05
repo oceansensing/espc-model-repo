@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "generated": "2026-12-05T23:51:29Z",
+ "mode": "full",
+ "fates": {
+  "currents-surface": "fresh",
+  "currents-50m": "fresh",
+  "currents-caps": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {
+  "currents-surface": {},
+  "currents-50m": {},
+  "currents-caps": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "currents-surface": "r20261204T12-f20261205T21-f20261206T00",
+  "currents-50m": "r20261204T12-f20261205T21-f20261206T00",
+  "currents-caps": "r20261204T12-f20261205T21-f20261206T00"
+ }
+}
