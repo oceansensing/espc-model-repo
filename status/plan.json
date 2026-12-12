@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T17:51:13Z",
+ "mode": "full",
+ "products": {
+  "currents-surface": {
+   "tile_key": "r20261211T12-f20261212T15-f20261212T18"
+  },
+  "currents-50m": {
+   "tile_key": "r20261211T12-f20261212T15-f20261212T18"
+  },
+  "currents-caps": {
+   "tile_key": "r20261211T12-f20261212T15-f20261212T18"
+  }
+ }
+}
