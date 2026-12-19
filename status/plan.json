@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "generated": "2026-12-19T12:20:16Z",
+ "mode": "full",
+ "products": {
+  "currents-surface": {
+   "tile_key": "r20261218T12-f20261219T12-f20261219T15",
+   "held_key": "r20261217T12-f20261219T06-f20261219T09"
+  },
+  "currents-50m": {
+   "tile_key": "r20261218T12-f20261219T12-f20261219T15",
+   "held_key": "r20261217T12-f20261219T06-f20261219T09"
+  },
+  "currents-caps": {
+   "tile_key": "r20261218T12-f20261219T12-f20261219T15",
+   "held_key": "r20261217T12-f20261219T06-f20261219T09"
+  }
+ }
+}

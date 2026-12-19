@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "product": "currents-surface",
+ "title": "Currents at the surface (ESPC)",
+ "fate": "held",
+ "reason": "step currents exit 1",
+ "checked": "2026-12-19T11:31:44Z",
+ "updated": "2026-12-19T08:31:36Z",
+ "hour": "2026-12-19T06:00:00Z",
+ "modelRun": "2026-12-17T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2026-12-19T06:00:00Z",
+  "2026-12-19T09:00:00Z"
+ ],
+ "files": {
+  "currents-antarctic-f45h.json": {
+   "bytes": 1543545
+  },
+  "currents-antarctic-vbar1d.json": {
+   "bytes": 3489724
+  },
+  "currents-antarctic.json": {
+   "bytes": 1539332
+  },
+  "currents-arctic-f45h.json": {
+   "bytes": 2148959
+  },
+  "currents-arctic-vbar1d.json": {
+   "bytes": 4408218
+  },
+  "currents-arctic.json": {
+   "bytes": 2150200
+  },
+  "currents-atlantic-f45h.json": {
+   "bytes": 683259
+  },
+  "currents-atlantic-vbar1d.json": {
+   "bytes": 1520191
+  },
+  "currents-atlantic.json": {
+   "bytes": 684260
+  },
+  "currents-f45h.json": {
+   "bytes": 576621
+  },
+  "currents-vbar1d.json": {
+   "bytes": 1240574
+  },
+  "currents.json": {
+   "bytes": 576942,
+   "sha256": "a71b443e8dcb1cf9aae89b126613e7ea38d50b55ccd71cfc6f7b9a3ee97dff0c"
+  }
+ },
+ "tiles": {
+  "tiles": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-f45h": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
