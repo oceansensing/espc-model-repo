@@ -1,0 +1,84 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T20:36:31Z",
+ "mode": "full",
+ "run": {
+  "id": "51994965999",
+  "url": "https://github.com/oceansensing/espc-model-repo/actions/runs/51994965999"
+ },
+ "schedule": {
+  "crons": [
+   "7,27,47 * * * *",
+   "12 0,3,6,9,12,15,18,21 * * *"
+  ],
+  "longestGapHours": 0.33
+ },
+ "products": {
+  "currents-surface": {
+   "title": "Currents at the surface (ESPC)",
+   "roots": [
+    "currents.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:36:31Z",
+   "updated": "2026-12-26T19:16:33Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T18:00:00Z",
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": -0.39
+  },
+  "currents-50m": {
+   "title": "Currents at 50 m (ESPC)",
+   "roots": [
+    "currents-50m.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:36:31Z",
+   "updated": "2026-12-26T19:16:33Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T18:00:00Z",
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": -0.39
+  },
+  "currents-caps": {
+   "title": "Currents averaged to 200, 350 and 1000 m (ESPC)",
+   "roots": [
+    "currents-avg200m.json",
+    "currents-avg350m.json",
+    "currents-avg1000m.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T20:36:31Z",
+   "updated": "2026-12-26T20:36:31Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-25T12:00:00Z",
+   "source": "US Navy ESPC-D-V02",
+   "hours": [
+    "2026-12-26T18:00:00Z",
+    "2026-12-26T21:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": -0.39
+  }
+ }
+}
