@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- The one hand-written page in this repository. The workflow copies it to
+     the publish root because workflow-mode Pages never runs Jekyll: a README
+     shipped as index.md is a file rather than a page, and the first
+     generation of this pipeline answered 404 at its root from the day it
+     launched with nothing to say so. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>espc-model-repo</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 40rem;
+         margin: 3rem auto; padding: 0 1rem; color: #1a1f24; background: #fff; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #d7dde3; background: #14181c; }
+    a { color: #7db3e8; }
+  }
+  code { font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>espc-model-repo</h1>
+<p>One half of one model: the US Navy ESPC-D-V02 currents, at the surface,
+at 50 m, and depth-averaged to three caps, for the
+<a href="https://oceansensing.org/visualization/">ocean map</a>. The
+scalar fields off the same run — temperature, salinity, height and sea ice —
+are published by
+<a href="https://oceansensing.org/espc-model-fields-repo/">espc-model-fields-repo</a>,
+split from these because the vector tiles are what cost bytes.</p>
+<p>The name is a legacy one. Under the convention every model follows now
+this would be <code>espc-model-currents-repo</code>; it was not renamed
+because this URL is a live origin, and GitHub Pages does not reliably
+redirect a renamed project site.</p>
+<p>It is not a public API. The files under <code>map/</code> exist to be read
+by the map, and their layout is that map's contract.</p>
+<p>What is fresh, what is held, and which roots this origin serves:
+<a href="status/status.json">status/status.json</a>. The run's intent and
+outcome sit beside it as <code>plan.json</code> and <code>receipt.json</code>.</p>
+<p>How it works, and why it holds no code of its own:
+<a href="https://github.com/oceansensing/espc-model-repo">the repository
+README</a>.</p>
+</body>
+</html>
