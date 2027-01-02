@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "product": "currents-50m",
+ "title": "Currents at 50 m (ESPC)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T14:52:02Z",
+ "began": "2027-01-02T14:51:43Z",
+ "updated": "2027-01-02T13:17:46Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-01T12:00:00Z",
+ "source": "US Navy ESPC-D-V02",
+ "hours": [
+  "2027-01-02T12:00:00Z",
+  "2027-01-02T15:00:00Z"
+ ],
+ "files": {
+  "currents-50m-f27h.json": {
+   "bytes": 563444
+  },
+  "currents-50m-vbar1d.json": {
+   "bytes": 1202169
+  },
+  "currents-50m.json": {
+   "bytes": 562786,
+   "sha256": "b20016340f8bf524b727f38701be58932ecfd2e02f22f9165308f561c80c46a4"
+  },
+  "currents-antarctic-50m-f27h.json": {
+   "bytes": 1483290
+  },
+  "currents-antarctic-50m-vbar1d.json": {
+   "bytes": 3344726
+  },
+  "currents-antarctic-50m.json": {
+   "bytes": 1477125
+  },
+  "currents-arctic-50m-f27h.json": {
+   "bytes": 2084466
+  },
+  "currents-arctic-50m-vbar1d.json": {
+   "bytes": 4184246
+  },
+  "currents-arctic-50m.json": {
+   "bytes": 2083272
+  },
+  "currents-atlantic-50m-f27h.json": {
+   "bytes": 678235
+  },
+  "currents-atlantic-50m-vbar1d.json": {
+   "bytes": 1483033
+  },
+  "currents-atlantic-50m.json": {
+   "bytes": 677419
+  }
+ },
+ "tiles": {
+  "tiles-50m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-50m-f27h": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
